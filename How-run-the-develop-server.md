@@ -52,3 +52,10 @@ You can now view js in the browser.
 Note that the development build is not optimized.
 To create a production build, use npm run build.
 ```
+
+## Start gRPC HTTP bridge gateway
+```
+./go proxy 
+```
+
+Starts at port 9090
